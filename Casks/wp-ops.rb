@@ -8,25 +8,25 @@ cask "wp-ops" do
     end
   end
 
-  version "5.50.0"
+  version "5.51.0"
 
   on_macos do
     on_arm do
-      sha256 "9722c9e50ec24f0c920ccb06f0fdaf29b2ad3cf78f4a57ea593abae0cef9673e"
+      sha256 "4405b644fa3fb59712b7a28c0197c1424dd72736e5702e6cc4e8060a49f0cf28"
       url "https://github.com/imagewize/wp-ops/releases/download/v#{version}/wp-ops_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "18c9a0c8ccb70b364efa98574b669823951edc1f28d2a9c0573a4462aaaf55b8"
+      sha256 "e5b89912ae7ac25f937dae919cda89e8de94af332f941f8ef27792edc62437e9"
       url "https://github.com/imagewize/wp-ops/releases/download/v#{version}/wp-ops_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "f8f8e37c3aa62a9d96d2de0cee547d91d8a372c1d2fc9b882eb0d8d4149374b3"
+      sha256 "fea71e302e370b592a722260c8abb5c58dcda1c18f548ba7959e5b6041ad2d96"
       url "https://github.com/imagewize/wp-ops/releases/download/v#{version}/wp-ops_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "bfb92bfafabae30ed31fb83b00e12e4f092c450f6645596830a68e1a05e126a3"
+      sha256 "edf36b0979d549e0f17e2c98c7f7b85b3024e566008114ce5ef0e0b0059d83f5"
       url "https://github.com/imagewize/wp-ops/releases/download/v#{version}/wp-ops_#{version}_linux_amd64.tar.gz"
     end
   end
